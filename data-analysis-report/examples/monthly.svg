@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="366" viewBox="0 0 780 366" role="img" aria-label="Выручка по месяцам (₽)">
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<text x="20" y="34" fill="#183449" font-family="Arial,sans-serif" font-size="21" font-weight="700">Выручка по месяцам (₽)</text>
+<title>2026-07: 310 300 ₽</title>
+<text x="20" y="77" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-07</text>
+<rect x="220" y="60" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="60" width="161.34" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="77" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">310 300 ₽</text>
+<title>2026-08: 408 050 ₽</title>
+<text x="20" y="125" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-08</text>
+<rect x="220" y="108" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="108" width="212.17" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="125" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">408 050 ₽</text>
+<title>2026-09: 515 200 ₽</title>
+<text x="20" y="173" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-09</text>
+<rect x="220" y="156" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="156" width="267.88" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="173" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">515 200 ₽</text>
+<title>2026-10: 618 800 ₽</title>
+<text x="20" y="221" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-10</text>
+<rect x="220" y="204" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="204" width="321.75" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="221" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">618 800 ₽</text>
+<title>2026-11: 613 100 ₽</title>
+<text x="20" y="269" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-11</text>
+<rect x="220" y="252" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="252" width="318.78" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="269" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">613 100 ₽</text>
+<title>2026-12: 769 300 ₽</title>
+<text x="20" y="317" fill="#243b4d" font-family="Arial,sans-serif" font-size="15">2026-12</text>
+<rect x="220" y="300" width="400" height="22" rx="5" fill="#edf2f4"/>
+<rect x="220" y="300" width="400.00" height="22" rx="5" fill="#087f82"/>
+<text x="632" y="317" fill="#183449" font-family="Arial,sans-serif" font-size="15" font-weight="700">769 300 ₽</text>
+</svg>
