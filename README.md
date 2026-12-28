@@ -7,7 +7,6 @@
 | [Telegram-бот для заявок](telegram-request-bot/) | Меню, FAQ, оформление/отмена заявки, SQLite, административный экспорт | Рабочая логика и демонстрация без токена |
 | [Очистка Excel и CSV](excel-cleanup/) | Валидация, удаление дублей, расчёт итогов и журнал ошибок | [Пример Excel-отчёта](excel-cleanup/examples/report.xlsx) |
 | [Анализ данных интернет-магазина](data-analysis-report/) | Проверка CSV, расчёт показателей, графики, воспроизводимый отчёт | [HTML-отчёт](data-analysis-report/examples/report.html), [график выручки](data-analysis-report/examples/monthly.svg) |
-
 | [Коммерческий Excel-кейс: прайс и остатки](excel-retail-cleanup/) | 148 строк → 128 уникальных SKU; 12 дублей, 8 ошибок | [До и после](excel-retail-cleanup/preview.webp), [готовый XLSX](excel-retail-cleanup/cleaned.xlsx) |
 | [Интерактивный дашборд продаж](retail-dashboard/) | 5 KPI, динамика, сравнение с прошлым годом, фильтры по периоду, категории и каналу | [Превью](retail-dashboard/preview.webp), [автономный HTML](retail-dashboard/dashboard_compact.html) |
 
